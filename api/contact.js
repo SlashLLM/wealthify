@@ -9,7 +9,6 @@ const ADVISERS = {
   'jeeson-joseph': 'Jeeson Joseph',
   'vinod-anthony': 'Vinod Pudushery Anthony',
   'tem-huang': 'Tem Huang',
-  'kristina-lusby': 'Kristina Lusby',
   'tinia-jeffy': 'Tinia Jeffy',
   'tisson-thomas': 'Tisson Thomas',
 };
